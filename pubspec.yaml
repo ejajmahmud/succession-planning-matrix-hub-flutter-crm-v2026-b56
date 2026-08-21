@@ -1,0 +1,15 @@
+name: succession_planning_matrix_hub_flutter_crm_v2026_b56
+description: Talent Succession Planning & Leadership Matrix powered by Flutter 3.22 / Dart Mobile CRM & Offline Sync Engine
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
